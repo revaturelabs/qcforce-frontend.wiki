@@ -4,7 +4,7 @@ This document was created on June 27, 2020.
 This document is primarily intended for Revature Software Developers who pick up this project after us,
 or anyone else who is interested.
 
-Here I will give a list of all the libraries we used for this project in addition to Angular. 
+Here I will give a list of all the libraries we used for this project. 
 
  - [Angular](https://angular.io/docs).
  - [NgRx](https://ngrx.io/docs). NgRx is a library that helps to implement Redux principles in Angular projects. If you don't know what Redux principles are, I recommend the link to the [Redux Docs](https://redux.js.org/introduction/three-principles/).
