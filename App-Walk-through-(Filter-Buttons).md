@@ -14,4 +14,13 @@ My team did a lot of work in the last couple of days of our sprint to get everyt
 The purpose of these and other articles is to explain our thought process, which ranges between different files, so that the following sprint can understand our process.
 
 # What is a filter button
- 
+
+Our code is currently hosted here - [http://qcforce-frontend.s3-website.us-east-2.amazonaws.com](http://qcforce-frontend.s3-website.us-east-2.amazonaws.com). 
+
+If you go to the website, and click on Reports in the header menu, you see the following page
+
+(Image here)
+
+In particular, up top you see the filter buttons, or filter navitems.
+
+(Image here)
