@@ -4,4 +4,4 @@ QCForce is a web application to help manage QC surveys for Revature training. Th
 
 1. To check list of used technologies refer to [List of Technologies](https://github.com/revaturelabs/qcforce-frontend/wiki/List-of-Technologies);
 2. All endpoints from survey and training services for future development are available at [List of Endpoints](https://github.com/revaturelabs/qcforce-frontend/wiki/List-of-Endpoints);
-3. To get familiar with our application take a look guides [Structure]() and []();
+3. To get familiar with our application take a look guides [NgRx setup](https://github.com/revaturelabs/qcforce-frontend/wiki/App-Walkthrough-(NgRx-setup)) and [Filter Buttons](https://github.com/revaturelabs/qcforce-frontend/wiki/App-Walkthrough-(Filter-Buttons));
